@@ -19,7 +19,6 @@ A simple full-stack shopping cart built with React (frontend) and Node.js (backe
 ---
 
 ## Installation and Setup
-
 # 1. Clone the repository
 git clone https://github.com/your-username/mock-ecom-cart.git
 cd mock-ecom-cart
@@ -37,6 +36,7 @@ node server.js
 # Backend will run on http://localhost:5000
 
 
+# API Endpoints
 GET     /api/products       -> Fetch all available products
 GET     /api/cart           -> Retrieve all items in the cart
 POST    /api/cart           -> Add an item to the cart
